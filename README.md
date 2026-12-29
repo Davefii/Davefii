@@ -7,7 +7,6 @@
 
 ## 👨‍💻 About me
 
-- 🎓 Web Developer Diploma, MTS Algeria (17.13/20)
 - 🔐 Interested in API security: JWT, refresh tokens, role and ownership authorization, rate limiting, audit logging
 - 🌱 Currently building a Book Store Management API and strengthening my ASP.NET Core and JavaScript skills
 
